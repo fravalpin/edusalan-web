@@ -2,6 +2,8 @@ import './styles.css';
 import { narratorVideos } from './data/videos.js';
 import { createYouTubeEmbedUrl } from './lib/youtube.js';
 
+const base = import.meta.env.BASE_URL;
+
 const gallery = document.querySelector('#narrator-gallery');
 const dialog = document.querySelector('#video-dialog');
 const dialogTitle = document.querySelector('#dialog-title');
@@ -12,7 +14,7 @@ let activeTrigger = null;
 gallery.innerHTML = narratorVideos.map((video) => `
   <article class="video-card">
     <button class="video-card__button" type="button" data-video-id="${video.id}" data-video-title="${video.title}" aria-label="Reproducir ${video.title}">
-      <img src="${video.thumbnail}" alt="Portada del vídeo ${video.title}" width="1280" height="720" loading="lazy">
+      <img src="${base}${video.thumbnail.slice(1)}" alt="Portada del vídeo ${video.title}" width="1280" height="720" loading="lazy">
       <span class="play-button" aria-hidden="true"></span>
     </button>
     <div class="video-card__meta">
