@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tres direcciones visuales para la web de Edu Salán — La voz del deporte.">
+  <title>Edu Salán — Propuestas visuales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --orange: #ff6a2b;
+      --orange-dark: #a93608;
+      --ink: #0b0d0e;
+      --ink-soft: #15191a;
+      --paper: #f2efe8;
+      --white: #fffef9;
+      --muted: #b7b8b3;
+      --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+      --body: "Manrope", "Helvetica Neue", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { background: var(--ink); }
+    body { margin: 0; font-family: var(--body); color: var(--ink); }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button:focus-visible, a:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+    [hidden] { display: none !important; }
+
+    .designer-bar {
+      min-height: 62px;
+      padding: 9px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      color: var(--white);
+      background: #1b1e1f;
+      border-bottom: 1px solid #353839;
+      font-size: 12px;
+    }
+    .designer-bar__title { font-weight: 700; letter-spacing: .04em; white-space: nowrap; }
+    .designer-bar__title span { color: var(--orange); }
+    .designer-bar__nav { display: flex; align-items: center; gap: 7px; }
+    .designer-bar__nav button {
+      min-height: 44px;
+      padding: 0 15px;
+      border: 1px solid #494c4d;
+      border-radius: 0;
+      color: #d8d9d5;
+      background: transparent;
+      font: 600 11px var(--body);
+      cursor: pointer;
+    }
+    .designer-bar__nav button:hover { border-color: var(--orange); color: var(--white); }
+    .designer-bar__nav button[aria-selected="true"] { background: var(--orange); border-color: var(--orange); color: var(--ink); }
+    .designer-bar__hint { color: #969996; white-space: nowrap; }
+    body.clean .designer-bar { display: none; }
+
+    .proposal { min-height: 100vh; }
+    body:not(.clean) .proposal { min-height: calc(100vh - 62px); }
+    .proposal.active { display: flex; flex-direction: column; }
+    .proposal h1, .proposal p { margin-top: 0; }
+    .eyebrow {
+      margin-bottom: 18px;
+      color: var(--orange);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+    }
+    .play-link { text-decoration: none; }
+    .video-frame { position: relative; margin: 0; }
+    .video-frame img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+    .play-button {
+      position: absolute;
+      inset: 22px 22px auto auto;
+      width: 68px;
+      height: 68px;
+      display: grid;
+      place-items: center;
+      border: 2px solid var(--orange);
+      border-radius: 50%;
+      background: rgba(11, 13, 14, .94);
+      transition: transform .2s ease, background .2s ease;
+    }
+    .play-button::after {
+      content: "";
+      width: 0;
+      height: 0;
+      margin-left: 6px;
+      border-top: 12px solid transparent;
+      border-bottom: 12px solid transparent;
+      border-left: 19px solid var(--orange);
+    }
+    .play-link:hover .play-button { transform: scale(1.07); background: var(--ink); }
+    .video-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      margin-top: 16px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+
+    .media-strip {
+      display: flex;
+      align-items: center;
+      gap: clamp(20px, 3vw, 48px);
+      padding: 18px 5vw;
+      background: #fff;
+      border-top: 1px solid #deddd8;
+    }
+    .media-strip__label {
+      flex: 0 0 auto;
+      max-width: 110px;
+      margin: 0;
+      color: #4b4e4b;
+      font-size: 10px;
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .media-strip__logos {
+      min-width: 0;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: clamp(18px, 2.5vw, 38px);
+    }
+    .media-strip__logos img { width: auto; max-width: 140px; height: 32px; object-fit: contain; }
+    .media-strip__logos img[alt="NBA"] { height: 48px; }
+    .media-strip__logos img[alt="Movistar Plus+"] { height: 38px; }
+    .media-strip__logos img[alt="Eurosport"],
+    .media-strip__logos img[alt="Euroleague"] { width: 130px; height: 34px; }
+    .media-strip__logos img.tall { width: 58px; max-width: 58px; height: 58px; }
+
+    /* 01 — Editorial: cabecera D1, fondo claro y reel protagonista. */
+    .editorial { background: var(--paper); }
+    .editorial__top {
+      min-height: 102px;
+      padding: 16px 5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+      color: var(--white);
+      background: var(--ink);
+    }
+    .editorial__logo { width: clamp(215px, 23vw, 300px); }
+    .editorial__roles {
+      margin: 0;
+      color: #e3e4df;
+      font-size: 11px;
+      letter-spacing: .14em;
+      text-align: right;
+      text-transform: uppercase;
+    }
+    .editorial__hero {
+      flex: 1;
+      display: grid;
+      grid-template-columns: minmax(0, .82fr) minmax(0, 1.35fr);
+      align-items: center;
+      gap: clamp(36px, 5vw, 80px);
+      padding: clamp(36px, 5vw, 74px) 5vw clamp(34px, 4vw, 58px);
+    }
+    .editorial__eyebrow { color: var(--orange-dark); }
+    .editorial h1 {
+      max-width: 620px;
+      margin-bottom: 26px;
+      font-family: var(--display);
+      font-size: clamp(62px, 6.4vw, 104px);
+      font-weight: 800;
+      line-height: .86;
+      letter-spacing: -.025em;
+      text-transform: uppercase;
+      text-wrap: balance;
+    }
+    .editorial h1 span { color: var(--orange-dark); }
+    .editorial__bio { max-width: 51ch; margin-bottom: 0; font-size: 15px; line-height: 1.7; }
+    .editorial__video { padding: 0 18px 18px 0; }
+    .editorial__video::after {
+      content: "";
+      position: absolute;
+      z-index: 0;
+      right: 0;
+      bottom: 42px;
+      width: calc(100% - 18px);
+      height: calc(100% - 58px);
+      background: var(--orange);
+    }
+    .editorial__video .play-link { position: relative; z-index: 1; display: block; background: var(--ink); }
+    .editorial__video .video-meta { position: relative; z-index: 1; }
+    .editorial__video .video-meta span:last-child { color: var(--orange-dark); }
+
+    /* 02 — Marca: A1 a gran escala y lenguaje audiovisual oscuro. */
+    .broadcast { color: var(--white); background: var(--ink); }
+    .broadcast__top {
+      min-height: 86px;
+      padding: 18px 4.5vw;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #303334;
+    }
+    .broadcast__mark { width: 52px; }
+    .broadcast__top-link {
+      color: var(--orange);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    .broadcast__hero {
+      flex: 1;
+      display: grid;
+      grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+      align-items: center;
+      gap: clamp(40px, 5vw, 82px);
+      padding: clamp(30px, 4vw, 60px) 4.5vw;
+    }
+    .broadcast__brand { max-width: 560px; }
+    .broadcast__logo { width: 100%; max-height: 360px; object-fit: contain; object-position: left center; }
+    .broadcast__bio { max-width: 49ch; margin: 30px 0 0; color: #d3d5d0; font-size: 14px; line-height: 1.7; }
+    .broadcast__bio strong { color: var(--white); font-weight: 600; }
+    .broadcast__video { padding: 18px 0 0 18px; }
+    .broadcast__video::before {
+      content: "";
+      position: absolute;
+      inset: 0 18px 38px 0;
+      border-top: 2px solid var(--orange);
+      border-left: 2px solid var(--orange);
+      pointer-events: none;
+    }
+    .broadcast__video .play-link { display: block; border: 1px solid #3c3f40; }
+    .broadcast__video-label {
+      position: absolute;
+      top: 0;
+      left: 36px;
+      padding: 7px 12px;
+      color: var(--ink);
+      background: var(--orange);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+    .broadcast__video .video-meta { color: #a9aba7; }
+    .broadcast__video .video-meta span:last-child { color: var(--orange); }
+
+    /* 03 — Retrato: B3, contraste tipográfico y naranja a todo color. */
+    .portrait { background: var(--orange); }
+    .portrait__layout {
+      flex: 1;
+      display: grid;
+      grid-template-columns: minmax(340px, .82fr) minmax(0, 1.18fr);
+      min-height: 0;
+    }
+    .portrait__visual { min-height: 500px; display: flex; align-items: center; overflow: hidden; background: var(--ink); }
+    .portrait__visual img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; }
+    .portrait__content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 28px clamp(34px, 5vw, 78px) 38px;
+    }
+    .portrait__top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: clamp(24px, 4vh, 48px);
+    }
+    .portrait__avatar { width: 60px; }
+    .portrait__top span { max-width: 290px; font-size: 11px; font-weight: 700; line-height: 1.5; letter-spacing: .14em; text-align: right; text-transform: uppercase; }
+    .portrait h1 {
+      margin-bottom: 18px;
+      font-family: var(--display);
+      font-size: clamp(94px, 10vw, 160px);
+      font-weight: 900;
+      line-height: .72;
+      letter-spacing: -.035em;
+      text-transform: uppercase;
+    }
+    .portrait__tagline {
+      margin-bottom: 24px;
+      padding: 11px 0;
+      border-top: 1px solid rgba(11, 13, 14, .55);
+      border-bottom: 1px solid rgba(11, 13, 14, .55);
+      font-size: clamp(11px, 1vw, 14px);
+      font-weight: 700;
+      letter-spacing: .25em;
+      text-transform: uppercase;
+    }
+    .portrait__bio { max-width: 54ch; margin-bottom: 26px; font-size: 14px; font-weight: 500; line-height: 1.65; }
+    .portrait__cta {
+      width: fit-content;
+      min-height: 58px;
+      padding: 0 24px;
+      display: inline-flex;
+      align-items: center;
+      gap: 28px;
+      color: var(--white);
+      background: var(--ink);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    .portrait__cta span { color: var(--orange); font-size: 20px; }
+    .portrait__cta:hover { background: #242829; }
+
+    @media (max-width: 980px) {
+      .designer-bar__hint { display: none; }
+      .editorial__hero, .broadcast__hero { gap: 30px; }
+      .editorial__bio, .broadcast__bio, .portrait__bio { font-size: 13px; }
+      .portrait__layout { grid-template-columns: minmax(300px, .75fr) minmax(0, 1.25fr); }
+      .portrait h1 { font-size: clamp(82px, 11vw, 118px); }
+      .media-strip__logos { overflow-x: auto; justify-content: flex-start; padding: 5px 0; }
+      .media-strip__logos img { flex: 0 0 auto; }
+    }
+
+    @media (max-width: 760px) {
+      .designer-bar { align-items: flex-start; flex-direction: column; gap: 8px; }
+      .designer-bar__nav { width: 100%; }
+      .designer-bar__nav button { flex: 1; padding: 0 8px; font-size: 10px; }
+      body:not(.clean) .proposal { min-height: calc(100vh - 114px); }
+      .editorial__top { min-height: 84px; padding: 14px 22px; }
+      .editorial__logo { width: 205px; }
+      .editorial__roles { display: none; }
+      .editorial__hero, .broadcast__hero {
+        grid-template-columns: 1fr;
+        gap: 34px;
+        padding: 34px 22px;
+      }
+      .editorial h1 { max-width: 500px; font-size: clamp(58px, 18vw, 82px); }
+      .editorial__bio, .broadcast__bio, .portrait__bio { font-size: 14px; }
+      .editorial__video { padding-right: 10px; }
+      .editorial__video::after { width: calc(100% - 10px); }
+      .broadcast__top { padding: 16px 22px; }
+      .broadcast__brand { max-width: 470px; }
+      .broadcast__logo { max-height: none; }
+      .broadcast__video { padding-left: 10px; }
+      .broadcast__video-label { left: 24px; }
+      .portrait__layout { grid-template-columns: 1fr; }
+      .portrait__visual { min-height: 0; max-height: 560px; aspect-ratio: 1 / 1; }
+      .portrait__content { padding: 28px 22px 36px; }
+      .portrait__top { margin-bottom: 34px; }
+      .portrait h1 { font-size: clamp(94px, 29vw, 138px); }
+      .portrait__tagline { font-size: 11px; }
+      .media-strip { padding: 15px 22px; gap: 18px; }
+      .media-strip__label { display: none; }
+      .media-strip__logos { gap: 26px; }
+      .play-button { inset: 12px 12px auto auto; width: 52px; height: 52px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="designer-bar" aria-label="Selector de propuestas">
+    <div class="designer-bar__title"><span>EDU SALÁN</span> / Direcciones visuales</div>
+    <nav class="designer-bar__nav" aria-label="Elegir diseño">
+      <button type="button" data-target="editorial" aria-selected="true">01 · Editorial</button>
+      <button type="button" data-target="marca" aria-selected="false">02 · Marca</button>
+      <button type="button" data-target="retrato" aria-selected="false">03 · Retrato</button>
+    </nav>
+    <div class="designer-bar__hint">← → para navegar · DAZN pendiente</div>
+  </header>
+
+  <main>
+    <article class="proposal editorial active" id="editorial" aria-label="Propuesta 1: Editorial">
+      <header class="editorial__top">
+        <img class="editorial__logo" src="assets/logo-header.png" alt="Edu Salán — La voz del deporte">
+        <p class="editorial__roles">Narrador · Presentador · Analista<br>Reportero · Guionista · Editor</p>
+      </header>
+      <div class="editorial__hero">
+        <section>
+          <p class="eyebrow editorial__eyebrow">Reel / Videobook</p>
+          <h1>La voz del deporte… <span>y mucho más.</span></h1>
+          <p class="editorial__bio">Narrador, presentador, analista, reportero, guionista y editor, ha puesto voz a la NBA, Wimbledon, Roland Garros, el Open de Australia o los Juegos Olímpicos de invierno, entre otros grandes eventos mundiales.</p>
+        </section>
+        <figure class="video-frame editorial__video">
+          <a class="play-link" href="https://youtu.be/N4VW6jTaCvY" target="_blank" rel="noopener noreferrer" aria-label="Reproducir reel y videobook de Edu Salán en YouTube">
+            <img src="assets/reel.jpg" alt="Portada del reel y videobook de Edu Salán">
+            <span class="play-button" aria-hidden="true"></span>
+          </a>
+          <figcaption class="video-meta"><span>Una voz. Múltiples disciplinas.</span><span>Ver en YouTube ↗</span></figcaption>
+        </figure>
+      </div>
+      <footer class="media-strip" aria-label="Medios en los que ha trabajado Edu Salán">
+        <p class="media-strip__label">Ha trabajado con</p>
+        <div class="media-strip__logos">
+          <img src="assets/media-espn.png" alt="ESPN">
+          <img src="assets/media-netflix.png" alt="Netflix">
+          <img src="assets/media-nba.png" alt="NBA">
+          <img src="assets/media-movistar-plus.png" alt="Movistar Plus+">
+          <img src="assets/media-eurosport.png" alt="Eurosport">
+          <img class="tall" src="assets/media-mutua-madrid-open.png" alt="Mutua Madrid Open">
+          <img src="assets/media-euroleague.png" alt="Euroleague">
+        </div>
+      </footer>
+    </article>
+
+    <article class="proposal broadcast" id="marca" aria-label="Propuesta 2: Marca" hidden>
+      <header class="broadcast__top">
+        <img class="broadcast__mark" src="assets/mark-es.png" alt="Monograma ES de Edu Salán">
+        <a class="broadcast__top-link" href="https://youtu.be/N4VW6jTaCvY" target="_blank" rel="noopener noreferrer">Reel / Videobook ↗</a>
+      </header>
+      <div class="broadcast__hero">
+        <section class="broadcast__brand">
+          <img class="broadcast__logo" src="assets/logo-wave.png" alt="Edu Salán — La voz del deporte">
+          <p class="broadcast__bio"><strong>Edu Salán es la voz del deporte… y mucho más.</strong> Narrador, presentador, analista, reportero, guionista y editor. Ha puesto voz a la NBA, Wimbledon, Roland Garros, el Open de Australia o los Juegos Olímpicos de invierno.</p>
+        </section>
+        <figure class="video-frame broadcast__video">
+          <span class="broadcast__video-label">Reel / Videobook</span>
+          <a class="play-link" href="https://youtu.be/N4VW6jTaCvY" target="_blank" rel="noopener noreferrer" aria-label="Reproducir reel y videobook de Edu Salán en YouTube">
+            <img src="assets/reel.jpg" alt="Portada del reel y videobook de Edu Salán">
+            <span class="play-button" aria-hidden="true"></span>
+          </a>
+          <figcaption class="video-meta"><span>NBA · Tenis · Pádel · Grandes historias</span><span>Play ↗</span></figcaption>
+        </figure>
+      </div>
+      <footer class="media-strip" aria-label="Medios en los que ha trabajado Edu Salán">
+        <p class="media-strip__label">Ha trabajado con</p>
+        <div class="media-strip__logos">
+          <img src="assets/media-espn.png" alt="ESPN">
+          <img src="assets/media-netflix.png" alt="Netflix">
+          <img src="assets/media-nba.png" alt="NBA">
+          <img src="assets/media-movistar-plus.png" alt="Movistar Plus+">
+          <img src="assets/media-eurosport.png" alt="Eurosport">
+          <img class="tall" src="assets/media-mutua-madrid-open.png" alt="Mutua Madrid Open">
+          <img src="assets/media-euroleague.png" alt="Euroleague">
+        </div>
+      </footer>
+    </article>
+
+    <article class="proposal portrait" id="retrato" aria-label="Propuesta 3: Retrato" hidden>
+      <div class="portrait__layout">
+        <div class="portrait__visual">
+          <img src="assets/edu-b3.webp" alt="Retrato de Edu Salán con el monograma ES y la onda de voz">
+        </div>
+        <section class="portrait__content">
+          <div class="portrait__top">
+            <img class="portrait__avatar" src="assets/avatar-es.png" alt="Monograma ES">
+            <span>La voz del deporte… y mucho más</span>
+          </div>
+          <h1>Edu<br>Salán</h1>
+          <p class="portrait__tagline">La voz del deporte</p>
+          <p class="portrait__bio">Narrador, presentador, analista, reportero, guionista y editor. La voz de la NBA, Wimbledon, Roland Garros, el Open de Australia y los Juegos Olímpicos de invierno, entre otros grandes eventos mundiales.</p>
+          <a class="portrait__cta" href="https://youtu.be/N4VW6jTaCvY" target="_blank" rel="noopener noreferrer">Ver reel / videobook <span>▶</span></a>
+        </section>
+      </div>
+      <footer class="media-strip" aria-label="Medios en los que ha trabajado Edu Salán">
+        <p class="media-strip__label">Ha trabajado con</p>
+        <div class="media-strip__logos">
+          <img src="assets/media-espn.png" alt="ESPN">
+          <img src="assets/media-netflix.png" alt="Netflix">
+          <img src="assets/media-nba.png" alt="NBA">
+          <img src="assets/media-movistar-plus.png" alt="Movistar Plus+">
+          <img src="assets/media-eurosport.png" alt="Eurosport">
+          <img class="tall" src="assets/media-mutua-madrid-open.png" alt="Mutua Madrid Open">
+          <img src="assets/media-euroleague.png" alt="Euroleague">
+        </div>
+      </footer>
+    </article>
+  </main>
+
+  <script>
+    const proposals = [...document.querySelectorAll('.proposal')];
+    const selectors = [...document.querySelectorAll('[data-target]')];
+    const titles = {
+      editorial: '01 · Editorial',
+      marca: '02 · Marca',
+      retrato: '03 · Retrato'
+    };
+
+    if (new URLSearchParams(location.search).get('clean') === '1') {
+      document.body.classList.add('clean');
+    }
+
+    function showProposal(id, updateUrl = true) {
+      const selected = proposals.find((proposal) => proposal.id === id) || proposals[0];
+      proposals.forEach((proposal) => {
+        const active = proposal === selected;
+        proposal.classList.toggle('active', active);
+        proposal.hidden = !active;
+      });
+      selectors.forEach((button) => {
+        button.setAttribute('aria-selected', String(button.dataset.target === selected.id));
+      });
+      document.title = `${titles[selected.id]} — Edu Salán`;
+      try { localStorage.setItem('edusalan-design', selected.id); } catch (_) {}
+      if (updateUrl) history.replaceState(null, '', `#${selected.id}`);
+    }
+
+    selectors.forEach((button) => {
+      button.addEventListener('click', () => showProposal(button.dataset.target));
+    });
+
+    window.addEventListener('hashchange', () => {
+      const id = location.hash.slice(1);
+      if (titles[id]) showProposal(id, false);
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+      const current = proposals.findIndex((proposal) => !proposal.hidden);
+      const direction = event.key === 'ArrowRight' ? 1 : -1;
+      const next = (current + direction + proposals.length) % proposals.length;
+      showProposal(proposals[next].id);
+    });
+
+    let initial = location.hash.slice(1);
+    if (!titles[initial]) {
+      try { initial = localStorage.getItem('edusalan-design'); } catch (_) {}
+    }
+    showProposal(titles[initial] ? initial : 'editorial', false);
+  </script>
+</body>
+</html>

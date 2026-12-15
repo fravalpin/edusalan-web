@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Edu Salán — La voz del deporte. Narrador, presentador, analista, reportero, guionista y editor.">
+    <meta name="theme-color" content="#0b0d0e">
+    <title>Edu Salán — La voz del deporte</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#narrador">Saltar a la galería de vídeos</a>
+
+    <header class="site-header">
+      <a class="site-header__brand" href="#presentacion" aria-label="Edu Salán, volver al inicio">
+        <img src="/assets/logo-header.png" alt="Edu Salán — La voz del deporte" width="1400" height="375">
+      </a>
+      <p class="site-header__roles">Narrador · Presentador · Analista<br>Reportero · Guionista · Editor</p>
+    </header>
+
+    <main>
+      <section class="presentation" id="presentacion" aria-labelledby="presentation-title">
+        <div class="presentation__copy">
+          <p class="eyebrow">Reel / Videobook</p>
+          <h1 id="presentation-title">La voz del deporte… <span>y mucho más.</span></h1>
+          <p class="presentation__bio">Narrador, presentador, analista, reportero, guionista y editor, ha puesto voz a la NBA, Wimbledon, Roland Garros, el Open de Australia o los Juegos Olímpicos de invierno, entre otros grandes eventos mundiales.</p>
+        </div>
+
+        <figure class="reel-frame">
+          <button class="reel-frame__button" type="button" data-video-id="N4VW6jTaCvY" data-video-title="Reel / Videobook" aria-label="Reproducir reel y videobook de Edu Salán">
+            <img src="/assets/reel.jpg" alt="Portada del reel y videobook de Edu Salán" width="1280" height="720" fetchpriority="high">
+            <span class="play-button" aria-hidden="true"></span>
+          </button>
+          <figcaption class="video-meta">
+            <span>Una voz. Múltiples disciplinas.</span>
+            <a href="https://youtu.be/N4VW6jTaCvY" target="_blank" rel="noopener noreferrer">Ver en YouTube ↗</a>
+          </figcaption>
+        </figure>
+      </section>
+
+      <aside class="media-strip" aria-label="Medios en los que ha trabajado Edu Salán">
+        <p class="media-strip__label">Ha trabajado con</p>
+        <div class="media-strip__logos">
+          <img src="/assets/media-espn.png" alt="ESPN" loading="lazy">
+          <img src="/assets/media-netflix.png" alt="Netflix" loading="lazy">
+          <img src="/assets/media-nba.png" alt="NBA" loading="lazy">
+          <img src="/assets/media-movistar-plus.png" alt="Movistar Plus+" loading="lazy">
+          <img src="/assets/media-eurosport.png" alt="Eurosport" loading="lazy">
+          <img class="tall" src="/assets/media-mutua-madrid-open.png" alt="Mutua Madrid Open" loading="lazy">
+          <img src="/assets/media-euroleague.png" alt="Euroleague" loading="lazy">
+        </div>
+        <span class="media-strip__hint" aria-hidden="true">Desliza →</span>
+      </aside>
+
+      <div class="continuation">
+        <a href="#narrador">Descubrir narrador <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <section class="narrator" id="narrador" aria-labelledby="narrator-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">La voz del deporte</p>
+            <h2 id="narrator-title">Narrador<span>.</span></h2>
+          </div>
+          <p>De la NBA en DAZN a Wimbledon, Roland Garros o el Mutua Madrid Open: la voz que pone ritmo y emoción a las grandes citas del deporte.</p>
+        </div>
+
+        <div class="gallery-toolbar">
+          <p>Desliza o usa los controles para explorar</p>
+          <div class="gallery-toolbar__buttons">
+            <button type="button" data-scroll="previous" aria-label="Ver vídeo anterior">←</button>
+            <button type="button" data-scroll="next" aria-label="Ver vídeo siguiente">→</button>
+          </div>
+        </div>
+
+        <div class="video-rail" id="narrator-gallery" tabindex="0" aria-label="Vídeos de Edu Salán como narrador"></div>
+      </section>
+    </main>
+
+    <dialog class="video-dialog" id="video-dialog" aria-labelledby="dialog-title">
+      <div class="video-dialog__panel">
+        <header class="video-dialog__header">
+          <h2 id="dialog-title"></h2>
+          <button class="video-dialog__close" type="button" aria-label="Cerrar reproductor" autofocus>×</button>
+        </header>
+        <div class="video-dialog__player" id="video-player"></div>
+      </div>
+    </dialog>
+  </body>
+</html>

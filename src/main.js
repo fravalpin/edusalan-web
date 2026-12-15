@@ -1,0 +1,74 @@
+import './styles.css';
+import { narratorVideos } from './data/videos.js';
+import { createYouTubeEmbedUrl } from './lib/youtube.js';
+
+const gallery = document.querySelector('#narrator-gallery');
+const dialog = document.querySelector('#video-dialog');
+const dialogTitle = document.querySelector('#dialog-title');
+const player = document.querySelector('#video-player');
+const closeButton = document.querySelector('.video-dialog__close');
+let activeTrigger = null;
+
+gallery.innerHTML = narratorVideos.map((video) => `
+  <article class="video-card">
+    <button class="video-card__button" type="button" data-video-id="${video.id}" data-video-title="${video.title}" aria-label="Reproducir ${video.title}">
+      <img src="${video.thumbnail}" alt="Portada del vídeo ${video.title}" width="1280" height="720" loading="lazy">
+      <span class="play-button" aria-hidden="true"></span>
+    </button>
+    <div class="video-card__meta">
+      <h3>${video.title}</h3>
+      <span>Narrador</span>
+    </div>
+  </article>
+`).join('');
+
+function scrollGallery(direction) {
+  const card = gallery.querySelector('.video-card');
+  if (!card) return;
+  const gap = Number.parseFloat(getComputedStyle(gallery).columnGap) || 0;
+  const distance = card.getBoundingClientRect().width + gap;
+  gallery.scrollBy({ left: direction * distance, behavior: 'smooth' });
+}
+
+document.querySelectorAll('[data-scroll]').forEach((button) => {
+  button.addEventListener('click', () => {
+    scrollGallery(button.dataset.scroll === 'next' ? 1 : -1);
+  });
+});
+
+gallery.addEventListener('keydown', (event) => {
+  if (!['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
+  event.preventDefault();
+  scrollGallery(event.key === 'ArrowRight' ? 1 : -1);
+});
+
+document.addEventListener('click', (event) => {
+  const trigger = event.target.closest('[data-video-id]');
+  if (!trigger) return;
+
+  activeTrigger = trigger;
+  const { videoId, videoTitle } = trigger.dataset;
+  const iframe = document.createElement('iframe');
+  iframe.src = createYouTubeEmbedUrl(videoId);
+  iframe.title = `Reproductor: ${videoTitle}`;
+  iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+  iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+  iframe.allowFullscreen = true;
+
+  dialogTitle.textContent = videoTitle;
+  player.replaceChildren(iframe);
+  dialog.showModal();
+  document.body.classList.add('dialog-open');
+});
+
+closeButton.addEventListener('click', () => dialog.close());
+
+dialog.addEventListener('click', (event) => {
+  if (event.target === dialog) dialog.close();
+});
+
+dialog.addEventListener('close', () => {
+  player.replaceChildren();
+  document.body.classList.remove('dialog-open');
+  activeTrigger?.focus();
+});
