@@ -119,9 +119,9 @@ Portfolio one-page para **www.edusalan.com**.
 ## 6. Repositorio y publicación
 
 - [x] Crear el repositorio público `fravalpin/edusalan-web` y conectarlo con la carpeta local.
-- [ ] Preparar el primer commit y subir la rama `main`.
-- [ ] Configurar GitHub Actions para generar y publicar `dist/` en GitHub Pages.
-- [ ] Configurar Vite para el dominio personalizado y conservar el archivo `CNAME` en la publicación.
+- [x] Preparar el primer commit y subir la rama `main`.
+- [x] Configurar GitHub Actions para generar y publicar `dist/` en GitHub Pages.
+- [ ] Configurar Vite para el dominio personalizado y conservar el archivo `CNAME` en la publicación (de momento `base: '/edusalan-web/'` para la URL temporal de GitHub).
 - [ ] Configurar los DNS de `www.edusalan.com` y el dominio raíz según la configuración elegida.
 - [ ] Activar HTTPS y comprobar la redirección a la URL canónica.
 - [ ] Revisar en producción vídeos, formularios o email, redes, metadatos y recursos estáticos.
@@ -151,6 +151,7 @@ Portfolio one-page para **www.edusalan.com**.
 ## Registro de cambios
 
 - [2026-12-15] Dirección 01 Editorial + prototipo funcional de Presentación y Narrador — build de producción, cinco vídeos, galería, modal y responsive verificados; sin commit todavía.
+- [2026-12-15] Primer commit a `main` (`1d12a6c`) + despliegue automático por GitHub Actions. Live en https://fravalpin.github.io/edusalan-web/ (URL temporal; dominio `www.edusalan.com` pendiente).
 
 Usar esta plantilla al completar hitos:
 
