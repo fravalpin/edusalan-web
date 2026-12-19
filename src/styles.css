@@ -60,14 +60,16 @@ button:focus-visible, a:focus-visible, [tabindex]:focus-visible {
 }
 .site-header__brand { display: block; width: clamp(215px, 23vw, 300px); }
 .site-header__brand img { width: 100%; height: auto; }
-.site-header__roles {
-  margin: 0;
-  color: #e3e4df;
+.site-header__contact {
+  padding: 12px 0;
+  color: var(--white);
   font-size: 11px;
+  font-weight: 700;
   letter-spacing: .14em;
-  text-align: right;
+  text-decoration: none;
   text-transform: uppercase;
 }
+.site-header__contact:hover { color: var(--orange); }
 
 .presentation {
   display: grid;
@@ -94,6 +96,7 @@ button:focus-visible, a:focus-visible, [tabindex]:focus-visible {
   font-size: 15px;
   line-height: 1.7;
 }
+.presentation__bio + .presentation__bio { margin-top: 1.05em; }
 
 .reel-frame { position: relative; margin: 0; padding: 0 18px 0 0; }
 .reel-frame::after {
@@ -157,7 +160,7 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
 .media-strip {
   display: flex;
   align-items: center;
-  gap: clamp(20px, 3vw, 48px);
+  gap: clamp(18px, 2.5vw, 34px);
   padding: 18px 5vw;
   background: #fff;
   border-top: 1px solid #deddd8;
@@ -179,14 +182,16 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: clamp(18px, 2.5vw, 38px);
+  gap: clamp(14px, 1.8vw, 24px);
 }
-.media-strip__logos img { width: auto; max-width: 140px; height: 32px; object-fit: contain; }
-.media-strip__logos img[alt='NBA'] { height: 48px; }
-.media-strip__logos img[alt='Movistar Plus+'] { height: 38px; }
+.media-strip__logos img { width: auto; max-width: 120px; height: 26px; object-fit: contain; }
+.media-strip__logos img[alt='NBA'] { height: 42px; }
+.media-strip__logos img[alt='Movistar Plus+'] { height: 34px; }
 .media-strip__logos img[alt='Eurosport'],
-.media-strip__logos img[alt='Euroleague'] { width: 130px; height: 34px; }
-.media-strip__logos img.tall { width: 58px; max-width: 58px; height: 58px; }
+.media-strip__logos img[alt='Euroleague'],
+.media-strip__logos img[alt='Premier Padel'] { width: 110px; height: 28px; }
+.media-strip__logos img[alt='DAZN'] { width: 34px; height: 34px; }
+.media-strip__logos img.tall { width: 48px; max-width: 48px; height: 48px; }
 .media-strip__hint { display: none; }
 
 .continuation { background: var(--ink); }
@@ -315,6 +320,173 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
   text-transform: uppercase;
 }
 
+.documentaries {
+  padding: clamp(64px, 7vw, 112px) 0 clamp(76px, 8vw, 124px);
+  color: var(--ink);
+  background: var(--paper);
+}
+.documentaries__heading {
+  grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr);
+  align-items: center;
+}
+.documentaries__heading .eyebrow { color: var(--orange-dark); font-size: 12px; }
+.documentaries__heading h2 { font-size: clamp(62px, 8vw, 130px); }
+.documentaries__heading h2 span { display: block; color: var(--orange-dark); }
+.documentaries__heading > p { color: #343736; }
+
+.doc-feature {
+  margin: clamp(40px, 5vw, 68px) 5vw 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(300px, .75fr);
+  color: var(--white);
+  background: var(--ink);
+}
+.doc-feature__thumb {
+  position: relative;
+  display: block;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: var(--ink-soft);
+  cursor: pointer;
+}
+.doc-feature__thumb img { width: 100%; height: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.doc-feature__panel {
+  padding: clamp(30px, 3.2vw, 50px);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 32px;
+}
+.doc-feature__panel .eyebrow { margin-bottom: 14px; color: var(--orange); }
+.doc-feature__panel h3 {
+  margin: 0 0 18px;
+  font-family: var(--display);
+  font-size: clamp(38px, 4vw, 58px);
+  font-weight: 700;
+  line-height: .96;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.doc-feature__panel p:not(.eyebrow) { max-width: 38ch; margin: 0; color: #c9cbc6; font-size: 14px; line-height: 1.65; }
+.doc-feature__cta {
+  align-self: flex-start;
+  min-height: 54px;
+  padding: 0 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  border: 1px solid var(--orange);
+  color: var(--orange);
+  background: transparent;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background .2s ease, color .2s ease;
+}
+.doc-feature__cta:hover { color: var(--ink); background: var(--orange); }
+
+.doc-grid {
+  padding: 28px 5vw 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px 24px;
+}
+.doc-card { min-width: 0; }
+.doc-card__button {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+.doc-card__media { position: relative; display: block; overflow: hidden; background: var(--ink); }
+.doc-card__media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .35s ease; }
+.doc-card__button:hover .doc-card__media img { transform: scale(1.025); }
+.doc-card__media .play-button { inset: 12px 12px auto auto; width: 48px; height: 48px; border-width: 1.5px; }
+.doc-card__media .play-button::after { margin-left: 4px; border-top-width: 8px; border-bottom-width: 8px; border-left-width: 13px; }
+.doc-card__meta {
+  width: 100%;
+  flex: 1;
+  padding-top: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.doc-card__title {
+  max-width: 24ch;
+  font-family: var(--display);
+  font-size: clamp(25px, 2.1vw, 31px);
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.doc-card__action {
+  color: var(--orange-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.doc-card__button:hover .doc-card__action { text-decoration: underline; }
+
+.contact {
+  padding: clamp(72px, 8vw, 128px) 5vw;
+  color: var(--white);
+  background: var(--ink);
+  border-top: 1px solid #303334;
+}
+.contact .eyebrow { margin-bottom: 16px; color: var(--orange); }
+.contact h2 {
+  margin: 0 0 26px;
+  font-family: var(--display);
+  font-size: clamp(76px, 9vw, 150px);
+  font-weight: 800;
+  line-height: .8;
+  text-transform: uppercase;
+}
+.contact h2 span { color: var(--orange); }
+.contact__intro { max-width: 60ch; margin: 0 0 34px; color: #c9cbc6; font-size: 15px; line-height: 1.7; }
+.contact__email {
+  display: inline-block;
+  margin-bottom: 40px;
+  color: var(--white);
+  font-family: var(--display);
+  font-size: clamp(30px, 4vw, 56px);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid var(--orange);
+}
+.contact__email:hover { color: var(--orange); }
+.contact__socials {
+  margin: 0 0 48px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  list-style: none;
+}
+.contact__socials a {
+  color: #c9cbc6;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.contact__socials a:hover { color: var(--orange); text-decoration: underline; }
+.contact__legal { margin: 0; padding-top: 20px; color: #8f928f; font-size: 11px; border-top: 1px solid #303334; }
+
 .video-dialog {
   width: min(1000px, 92vw);
   max-width: none;
@@ -359,6 +531,12 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
   .presentation__bio, .section-heading > p { font-size: 13px; }
   .media-strip__logos { overflow-x: auto; justify-content: flex-start; padding: 5px 0; }
   .media-strip__logos img { flex: 0 0 auto; }
+  .doc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 900px) {
+  .doc-feature { grid-template-columns: 1fr; }
+  .doc-feature__panel { padding: 30px 28px 34px; }
 }
 
 @media (max-width: 760px) {
@@ -383,7 +561,9 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
   .media-strip__logos img[alt="NBA"] { height: 40px; }
   .media-strip__logos img[alt="Movistar Plus+"] { height: 32px; }
   .media-strip__logos img[alt="Eurosport"],
-  .media-strip__logos img[alt="Euroleague"] { width: 110px; height: 28px; }
+  .media-strip__logos img[alt="Euroleague"],
+  .media-strip__logos img[alt="Premier Padel"] { width: 110px; height: 28px; }
+  .media-strip__logos img[alt="DAZN"] { width: 34px; height: 34px; }
   .media-strip__logos img.tall { width: 48px; max-width: 48px; height: 48px; }
   .media-strip__hint {
     flex: 0 0 60px;
@@ -397,7 +577,7 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
     white-space: nowrap;
   }
   .section-heading { grid-template-columns: 1fr; gap: 30px; padding: 0 22px; }
-  .section-heading h2 { font-size: clamp(72px, 21vw, 104px); }
+  .section-heading h2 { font-size: clamp(68px, 21vw, 104px); }
   .gallery-toolbar { padding: 38px 22px 20px; }
   .gallery-toolbar > p { max-width: 180px; line-height: 1.6; }
   .gallery-toolbar__buttons button { width: 46px; height: 46px; }
@@ -406,6 +586,18 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
   .video-dialog { width: 96vw; }
   .video-dialog__header { min-height: 60px; padding-left: 16px; }
   .video-dialog__header h2 { font-size: 25px; }
+  .documentaries { padding: 58px 0 78px; }
+  .documentaries__heading { grid-template-columns: 1fr; gap: 28px; padding: 0 22px; }
+  .documentaries__heading h2 { font-size: clamp(48px, 15vw, 88px); }
+  .doc-feature { margin: 36px 22px 0; }
+  .doc-feature__panel { padding: 26px 22px 30px; gap: 26px; }
+  .doc-feature__panel h3 { font-size: 38px; }
+  .doc-grid { grid-template-columns: 1fr; gap: 30px; padding: 26px 22px 0; }
+  .doc-card__title { max-width: 26ch; font-size: 29px; }
+  .contact { padding: 60px 22px 72px; }
+  .contact h2 { font-size: clamp(68px, 23vw, 96px); }
+  .contact__email { font-size: clamp(26px, 8.5vw, 40px); }
+  .contact__socials { gap: 8px 16px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

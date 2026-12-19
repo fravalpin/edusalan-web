@@ -20,3 +20,51 @@ export const narratorVideos = [
     thumbnail: '/assets/videos/narrador-radio-redes.jpg',
   },
 ];
+
+export const documentaryVideos = [
+  {
+    id: 'sqOMNdTK7r8',
+    title: 'Carlos Alcaraz: A mi manera',
+    thumbnail: '/assets/videos/documentales-carlos-alcaraz.jpg',
+  },
+  {
+    id: 'jZlld_xm5bA',
+    title: 'Eslovenia: Detrás del Oro',
+    thumbnail: '/assets/videos/documentales-eslovenia.jpg',
+  },
+  {
+    id: 'mEELgB_fnd8',
+    title: 'Luka Doncic, Wonderboy',
+    thumbnail: '/assets/videos/documentales-luka-doncic.jpg',
+  },
+  {
+    id: 'r8pNWnGROxM',
+    title: 'El Hall of Fame del baloncesto',
+    thumbnail: '/assets/videos/documentales-hall-of-fame.jpg',
+  },
+  {
+    id: 'fMbdwdguE34',
+    title: 'Costa Rica 1990: Destino Confidencial',
+    thumbnail: '/assets/videos/documentales-costa-rica.jpg',
+  },
+  {
+    id: 'f4lptyscDq0',
+    title: 'La mujer en los Harlem Globetrotters',
+    thumbnail: '/assets/videos/documentales-globetrotters.jpg',
+  },
+  {
+    id: '1XBYp4k3R6E',
+    title: '125 años de baloncesto',
+    thumbnail: '/assets/videos/documentales-125-anos.jpg',
+  },
+  {
+    id: 'vrAsDH6X608',
+    title: 'El Replay Center de la NBA',
+    thumbnail: '/assets/videos/documentales-replay-center.jpg',
+  },
+  {
+    id: 'DsbAzj3G0Ys',
+    title: 'La fábrica del Real Madrid',
+    thumbnail: '/assets/videos/documentales-fabrica-madrid.jpg',
+  },
+];

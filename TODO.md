@@ -4,8 +4,8 @@ Portfolio one-page para **www.edusalan.com**.
 
 - **Fuente funcional:** `doc/specifications.docx`.
 - **Recursos disponibles:** `doc/LOGOS/`.
-- **Estado actual:** prototipo funcional de Presentación + Narrador completado con la dirección 01 Editorial.
-- **Próximo hito:** revisar el prototipo y continuar con Documentales y reportajes.
+- **Estado actual:** Presentación, Narrador y Documentales completados con la dirección 01 Editorial.
+- **Próximo hito:** continuar con Televisión y mantener el ritmo claro/oscuro de la página.
 - **Responsables y fechas:** pendientes de asignar.
 
 ## Cómo actualizar este archivo
@@ -31,15 +31,15 @@ Portfolio one-page para **www.edusalan.com**.
 - [x] Seleccionar la dirección visual **01 Editorial** como base del desarrollo.
 - [x] Elegir el logotipo **D1** como marca principal de la propuesta Editorial.
 - [ ] Elegir o preparar el favicon.
-- [ ] Conseguir el logo de **DAZN**; no aparece entre los logos de medios aportados.
+- [x] Conseguir e incorporar los logos de **DAZN** y **Premier Padel** (recibidos en `doc/CAMBIOS WEB 1/`).
 - [x] Revisar la calidad, transparencias y fondos de los logos aportados.
 - [x] Optimizar los recursos utilizados en el prototipo y copiarlos a `public/assets/`.
 - [ ] Optimizar las imágenes restantes cuando se incorporen nuevas secciones.
-- [x] Catalogar el reel y los vídeos de Narrador con título, categoría e identificador de YouTube.
+- [x] Catalogar el reel, los vídeos de Narrador y los nueve documentales con título, categoría e identificador de YouTube.
 - [ ] Catalogar los vídeos de las secciones restantes.
-- [x] Descargar y revisar las miniaturas del reel y de los cuatro vídeos de Narrador.
+- [x] Descargar y revisar las miniaturas del reel, los cuatro vídeos de Narrador y los nueve documentales.
 - [ ] Comprobar la disponibilidad de los vídeos de las secciones restantes.
-- [ ] Confirmar la dirección pública de contacto. Propuesta: `hola@edusalan.com` como redirección al correo actual.
+- [ ] Confirmar la dirección pública de contacto; provisionalmente se usa `hola@edusalan.com` como redirección al correo actual.
 - [ ] Confirmar si la primera versión tendrá sólo botón de email y redes, o también formulario externo.
 - [ ] Decidir si se añaden anclas discretas de navegación o sólo navegación por scroll.
 
@@ -83,15 +83,15 @@ Portfolio one-page para **www.edusalan.com**.
 
 ## 4. Página completa
 
-- [ ] Crear **Documentales y reportajes** con su texto y todos los vídeos del documento.
+- [x] Crear **Documentales y reportajes** con su texto, pieza destacada y los nueve vídeos del documento sobre fondo claro.
 - [ ] Crear **Televisión** con Presentador, Análisis, Entrevistas y Reportero.
 - [ ] Crear **Edición y locución** con todas las piezas indicadas.
 - [ ] Crear **Docencia** sin vídeos, respetando el texto facilitado.
 - [ ] Crear **In the Zone by Edu Salán** con su descripción y enlace al canal.
-- [ ] Crear **Contacto** con el email confirmado.
-- [ ] Añadir los enlaces a Instagram, X, LinkedIn y YouTube con sus iconos.
+- [x] Crear **Contacto** al final con email provisional y enlaces a redes.
+- [ ] Añadir iconos gráficos a los enlaces de Instagram, X, LinkedIn y YouTube (ahora son enlaces de texto).
 - [ ] Asegurar que los enlaces externos usan `target="_blank"` y `rel="noopener noreferrer"` cuando proceda.
-- [ ] Crear el cierre con logotipo y copyright.
+- [x] Crear el cierre con logotipo y copyright.
 - [ ] Añadir apariciones y transiciones discretas con CSS e IntersectionObserver.
 - [ ] Respetar `prefers-reduced-motion` y evitar animaciones imprescindibles para acceder al contenido.
 - [ ] Revisar el orden, los textos y todos los enlaces contra `doc/specifications.docx`.
@@ -152,6 +152,8 @@ Portfolio one-page para **www.edusalan.com**.
 
 - [2026-12-15] Dirección 01 Editorial + prototipo funcional de Presentación y Narrador — build de producción, cinco vídeos, galería, modal y responsive verificados; sin commit todavía.
 - [2026-12-15] Primer commit a `main` (`1d12a6c`) + despliegue automático por GitHub Actions. Live en https://fravalpin.github.io/edusalan-web/ (URL temporal; dominio `www.edusalan.com` pendiente).
+- [2026-12-16] Sección **Documentales y reportajes** sobre fondo claro: pieza destacada de Carlos Alcaraz + retícula de ocho piezas, nueve reproductores verificados y responsive 320–1440 px sin overflow; cambios aún sin commit.
+- [2026-12-17] Revisión de la pantalla de inicio: texto de presentación de cuatro párrafos, sin «Reel/Videobook» ni pie del vídeo, logos DAZN y Premier Padel añadidos y reordenados, cabecera con enlace a Contacto y sección de contacto al final; verificados y sin overflow; cambios aún sin commit.
 
 Usar esta plantilla al completar hitos:
 

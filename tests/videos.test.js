@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { narratorVideos } from '../src/data/videos.js';
+import { narratorVideos, documentaryVideos } from '../src/data/videos.js';
 
 test('el bloque Narrador mantiene los cuatro vídeos y el orden de las especificaciones', () => {
   assert.deepEqual(
@@ -15,4 +15,11 @@ test('cada vídeo de Narrador incluye título y una miniatura local', () => {
     assert.ok(video.title.length > 0);
     assert.match(video.thumbnail, /^\/assets\/videos\/[a-z0-9-]+\.jpg$/);
   }
+});
+
+test('Documentales conserva los nueve vídeos en el orden de las especificaciones', () => {
+  assert.deepEqual(
+    documentaryVideos.map((video) => video.id),
+    ['sqOMNdTK7r8', 'jZlld_xm5bA', 'mEELgB_fnd8', 'r8pNWnGROxM', 'fMbdwdguE34', 'f4lptyscDq0', '1XBYp4k3R6E', 'vrAsDH6X608', 'DsbAzj3G0Ys']
+  );
 });

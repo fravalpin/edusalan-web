@@ -1,5 +1,5 @@
 import './styles.css';
-import { narratorVideos } from './data/videos.js';
+import { narratorVideos, documentaryVideos } from './data/videos.js';
 import { createYouTubeEmbedUrl } from './lib/youtube.js';
 
 const base = import.meta.env.BASE_URL;
@@ -21,6 +21,39 @@ gallery.innerHTML = narratorVideos.map((video) => `
       <h3>${video.title}</h3>
       <span>Narrador</span>
     </div>
+  </article>
+`).join('');
+
+const [featuredDocumentary, ...documentaryGridVideos] = documentaryVideos;
+document.querySelector('#documentary-feature').innerHTML = `
+  <button class="doc-feature__thumb" type="button" data-video-id="${featuredDocumentary.id}" data-video-title="${featuredDocumentary.title}" aria-label="Reproducir ${featuredDocumentary.title}">
+    <img src="${base}${featuredDocumentary.thumbnail.slice(1)}" alt="Portada de ${featuredDocumentary.title}" width="1280" height="720" loading="lazy">
+    <span class="play-button" aria-hidden="true"></span>
+  </button>
+  <div class="doc-feature__panel">
+    <div>
+      <p class="eyebrow">Serie documental · Netflix</p>
+      <h3>${featuredDocumentary.title}</h3>
+      <p>Edu Salán fue guionista y jefe de contenidos de la serie documental sobre Carlos Alcaraz.</p>
+    </div>
+    <button class="doc-feature__cta" type="button" data-video-id="${featuredDocumentary.id}" data-video-title="${featuredDocumentary.title}">
+      Ver pieza <span aria-hidden="true">▶</span>
+    </button>
+  </div>
+`;
+
+document.querySelector('#documentary-grid').innerHTML = documentaryGridVideos.map((video) => `
+  <article class="doc-card">
+    <button class="doc-card__button" type="button" data-video-id="${video.id}" data-video-title="${video.title}" aria-label="Reproducir ${video.title}">
+      <span class="doc-card__media">
+        <img src="${base}${video.thumbnail.slice(1)}" alt="Portada de ${video.title}" width="1280" height="720" loading="lazy">
+        <span class="play-button" aria-hidden="true"></span>
+      </span>
+      <span class="doc-card__meta">
+        <span class="doc-card__title">${video.title}</span>
+        <span class="doc-card__action">Ver pieza ↗</span>
+      </span>
+    </button>
   </article>
 `).join('');
 
