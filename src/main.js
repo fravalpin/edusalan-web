@@ -1,5 +1,5 @@
 import './styles.css';
-import { narratorVideos, documentaryVideos } from './data/videos.js';
+import { narratorVideos, documentaryVideos, televisionVideos } from './data/videos.js';
 import { createYouTubeEmbedUrl } from './lib/youtube.js';
 
 const base = import.meta.env.BASE_URL;
@@ -54,6 +54,31 @@ document.querySelector('#documentary-grid').innerHTML = documentaryGridVideos.ma
         <span class="doc-card__action">Ver pieza ↗</span>
       </span>
     </button>
+  </article>
+`).join('');
+
+const [featuredTelevision, ...televisionListVideos] = televisionVideos;
+document.querySelector('#tv-feature').innerHTML = `
+  <button class="tv-feature__button" type="button" data-video-id="${featuredTelevision.id}" data-video-title="${featuredTelevision.title}" aria-label="Reproducir ${featuredTelevision.title}">
+    <img src="${base}${featuredTelevision.thumbnail.slice(1)}" alt="Portada de ${featuredTelevision.title}" width="1280" height="720" loading="lazy">
+    <span class="play-button" aria-hidden="true"></span>
+  </button>
+  <div class="tv-feature__meta">
+    <h3>${featuredTelevision.title}</h3>
+    <span>Ver pieza ↗</span>
+  </div>
+`;
+
+document.querySelector('#tv-list').innerHTML = televisionListVideos.map((video) => `
+  <article class="tv-row">
+    <button class="tv-row__button" type="button" data-video-id="${video.id}" data-video-title="${video.title}" aria-label="Reproducir ${video.title}">
+      <img src="${base}${video.thumbnail.slice(1)}" alt="Portada de ${video.title}" width="1280" height="720" loading="lazy">
+      <span class="play-button" aria-hidden="true"></span>
+    </button>
+    <div class="tv-row__meta">
+      <h3>${video.title}</h3>
+      <span>Ver pieza ↗</span>
+    </div>
   </article>
 `).join('');
 

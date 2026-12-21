@@ -68,3 +68,26 @@ export const documentaryVideos = [
     thumbnail: '/assets/videos/documentales-fabrica-madrid.jpg',
   },
 ];
+
+export const televisionVideos = [
+  {
+    id: 'R_SOBDIa-HA',
+    title: 'Presentador',
+    thumbnail: '/assets/videos/television-presentador.jpg',
+  },
+  {
+    id: 'lleXQoiqs_M',
+    title: 'Análisis',
+    thumbnail: '/assets/videos/television-analisis.jpg',
+  },
+  {
+    id: 'KLObRgHv-NI',
+    title: 'Entrevistas',
+    thumbnail: '/assets/videos/television-entrevistas.jpg',
+  },
+  {
+    id: 'Fb0DNyiNEdM',
+    title: 'Reportero',
+    thumbnail: '/assets/videos/television-reportero.jpg',
+  },
+];

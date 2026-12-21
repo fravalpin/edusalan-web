@@ -31,6 +31,7 @@ Prototipo funcional de **Presentación + Narrador** basado en la dirección visu
 - Controles por botones, gesto y teclado.
 - Reproductor en `<dialog>` usando `youtube-nocookie.com`; el iframe se elimina al cerrar.
 - **Documentales y reportajes** sobre fondo claro, con Carlos Alcaraz destacado y una retícula editorial de ocho piezas.
+- **Televisión** sobre fondo oscuro, con Presentador destacado y Análisis, Entrevistas y Reportero en columna.
 - Portada con texto de presentación de cuatro párrafos, logos DAZN y Premier Padel, y enlace «Contacto» en la cabecera.
 - Diseño responsive y sin overflow horizontal de página entre 320 y 1440 px.
 

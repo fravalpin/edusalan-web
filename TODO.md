@@ -4,8 +4,8 @@ Portfolio one-page para **www.edusalan.com**.
 
 - **Fuente funcional:** `doc/specifications.docx`.
 - **Recursos disponibles:** `doc/LOGOS/`.
-- **Estado actual:** Presentación, Narrador y Documentales completados con la dirección 01 Editorial.
-- **Próximo hito:** continuar con Televisión y mantener el ritmo claro/oscuro de la página.
+- **Estado actual:** Presentación, Narrador, Documentales y Televisión completados con la dirección 01 Editorial.
+- **Próximo hito:** continuar con Edición y locución.
 - **Responsables y fechas:** pendientes de asignar.
 
 ## Cómo actualizar este archivo
@@ -35,12 +35,12 @@ Portfolio one-page para **www.edusalan.com**.
 - [x] Revisar la calidad, transparencias y fondos de los logos aportados.
 - [x] Optimizar los recursos utilizados en el prototipo y copiarlos a `public/assets/`.
 - [ ] Optimizar las imágenes restantes cuando se incorporen nuevas secciones.
-- [x] Catalogar el reel, los vídeos de Narrador y los nueve documentales con título, categoría e identificador de YouTube.
-- [ ] Catalogar los vídeos de las secciones restantes.
-- [x] Descargar y revisar las miniaturas del reel, los cuatro vídeos de Narrador y los nueve documentales.
-- [ ] Comprobar la disponibilidad de los vídeos de las secciones restantes.
+- [x] Catalogar el reel, los vídeos de Narrador, los nueve documentales y los cuatro de Televisión con título, categoría e identificador de YouTube.
+- [ ] Catalogar los vídeos de las secciones restantes (Edición y locución).
+- [x] Descargar y revisar las miniaturas del reel, Narrador, Documentales y Televisión.
+- [ ] Comprobar la disponibilidad de los vídeos de Edición y locución.
 - [ ] Confirmar la dirección pública de contacto; provisionalmente se usa `hola@edusalan.com` como redirección al correo actual.
-- [ ] Confirmar si la primera versión tendrá sólo botón de email y redes, o también formulario externo.
+- [x] Decidido: sin formulario; el contacto será email y redes.
 - [ ] Decidir si se añaden anclas discretas de navegación o sólo navegación por scroll.
 
 **Criterio de cierre:** contenido y recursos de la primera versión identificados, decisiones abiertas anotadas y bloqueos externos visibles.
@@ -84,7 +84,7 @@ Portfolio one-page para **www.edusalan.com**.
 ## 4. Página completa
 
 - [x] Crear **Documentales y reportajes** con su texto, pieza destacada y los nueve vídeos del documento sobre fondo claro.
-- [ ] Crear **Televisión** con Presentador, Análisis, Entrevistas y Reportero.
+- [x] Crear **Televisión** con Presentador destacado y Análisis, Entrevistas y Reportero en columna, sobre fondo oscuro.
 - [ ] Crear **Edición y locución** con todas las piezas indicadas.
 - [ ] Crear **Docencia** sin vídeos, respetando el texto facilitado.
 - [ ] Crear **In the Zone by Edu Salán** con su descripción y enlace al canal.
@@ -146,7 +146,6 @@ Portfolio one-page para **www.edusalan.com**.
 - Contenido y fotografías de Black Mamba Studios pendientes.
 - Email público y sistema de contacto pendientes de confirmación.
 - Navegación mediante anclas pendiente de decidir en el prototipo.
-- Si se añade formulario, quedarán pendientes el proveedor externo, antispam y texto de privacidad.
 
 ## Registro de cambios
 
@@ -156,6 +155,7 @@ Portfolio one-page para **www.edusalan.com**.
 - [2026-12-17] Revisión de la pantalla de inicio: texto de presentación de cuatro párrafos, sin «Reel/Videobook» ni pie del vídeo, logos DAZN y Premier Padel añadidos y reordenados, cabecera con enlace a Contacto y sección de contacto al final; verificados y sin overflow; cambios aún sin commit.
 - [2026-12-19] Commit `a90a158` desplegado en GitHub Pages; live verificado en https://fravalpin.github.io/edusalan-web/ (nuevo texto, logos DAZN/Premier Padel y contacto presentes).
 - [2026-12-21] Squash de los refinamientos de portada y documentales: texto justificado y columna más ancha, scroll horizontal de documentales en móvil, titular a todo el ancho con standfirst «y mucho más.» (fuera del grid para no separarse en pantallas grandes) y margen del titular a 5px; desplegado y verificado.
+- [2026-12-21] Sección **Televisión** sobre fondo oscuro: Presentador destacado + Análisis, Entrevistas y Reportero en columna; cuatro reproductores verificados y responsive sin overflow; cambios aún sin commit.
 
 Usar esta plantilla al completar hitos:
 
