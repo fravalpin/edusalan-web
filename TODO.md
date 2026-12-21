@@ -154,6 +154,8 @@ Portfolio one-page para **www.edusalan.com**.
 - [2026-12-15] Primer commit a `main` (`1d12a6c`) + despliegue automático por GitHub Actions. Live en https://fravalpin.github.io/edusalan-web/ (URL temporal; dominio `www.edusalan.com` pendiente).
 - [2026-12-16] Sección **Documentales y reportajes** sobre fondo claro: pieza destacada de Carlos Alcaraz + retícula de ocho piezas, nueve reproductores verificados y responsive 320–1440 px sin overflow; cambios aún sin commit.
 - [2026-12-17] Revisión de la pantalla de inicio: texto de presentación de cuatro párrafos, sin «Reel/Videobook» ni pie del vídeo, logos DAZN y Premier Padel añadidos y reordenados, cabecera con enlace a Contacto y sección de contacto al final; verificados y sin overflow; cambios aún sin commit.
+- [2026-12-19] Commit `a90a158` desplegado en GitHub Pages; live verificado en https://fravalpin.github.io/edusalan-web/ (nuevo texto, logos DAZN/Premier Padel y contacto presentes).
+- [2026-12-21] Squash de los refinamientos de portada y documentales: texto justificado y columna más ancha, scroll horizontal de documentales en móvil, titular a todo el ancho con standfirst «y mucho más.» (fuera del grid para no separarse en pantallas grandes) y margen del titular a 5px; desplegado y verificado.
 
 Usar esta plantilla al completar hitos:
 
