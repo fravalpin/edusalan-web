@@ -155,7 +155,7 @@ Portfolio one-page para **www.edusalan.com**.
 - [2026-12-17] Revisión de la pantalla de inicio: texto de presentación de cuatro párrafos, sin «Reel/Videobook» ni pie del vídeo, logos DAZN y Premier Padel añadidos y reordenados, cabecera con enlace a Contacto y sección de contacto al final; verificados y sin overflow; cambios aún sin commit.
 - [2026-12-19] Commit `a90a158` desplegado en GitHub Pages; live verificado en https://fravalpin.github.io/edusalan-web/ (nuevo texto, logos DAZN/Premier Padel y contacto presentes).
 - [2026-12-21] Squash de los refinamientos de portada y documentales: texto justificado y columna más ancha, scroll horizontal de documentales en móvil, titular a todo el ancho con standfirst «y mucho más.» (fuera del grid para no separarse en pantallas grandes) y margen del titular a 5px; desplegado y verificado.
-- [2026-12-21] Sección **Televisión** sobre fondo oscuro: Presentador destacado + Análisis, Entrevistas y Reportero en columna; cuatro reproductores verificados y responsive sin overflow; cambios aún sin commit.
+- [2026-12-21] Sección **Televisión** sobre fondo oscuro: Presentador destacado centrado verticalmente y columna izquierda más ancha + Análisis, Entrevistas y Reportero en tres filas horizontales de igual altura; cuatro reproductores verificados y responsive sin overflow; desplegado y verificado.
 
 Usar esta plantilla al completar hitos:
 
