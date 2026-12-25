@@ -1,5 +1,5 @@
 import './styles.css';
-import { narratorVideos, documentaryVideos, televisionVideos } from './data/videos.js';
+import { narratorVideos, documentaryVideos, televisionVideos, editingVideos } from './data/videos.js';
 import { createYouTubeEmbedUrl } from './lib/youtube.js';
 
 const base = import.meta.env.BASE_URL;
@@ -79,6 +79,21 @@ document.querySelector('#tv-list').innerHTML = televisionListVideos.map((video) 
       <h3>${video.title}</h3>
       <span>Ver pieza ↗</span>
     </div>
+  </article>
+`).join('');
+
+document.querySelector('#editing-mosaic').innerHTML = editingVideos.map((video) => `
+  <article class="editing-card">
+    <button class="editing-card__button" type="button" data-video-id="${video.id}" data-video-title="${video.title}" aria-label="Reproducir ${video.title}">
+      <span class="editing-card__media">
+        <img src="${base}${video.thumbnail.slice(1)}" alt="Portada de ${video.title}" width="1280" height="720" loading="lazy">
+        <span class="play-button" aria-hidden="true"></span>
+      </span>
+      <span class="editing-card__meta">
+        <span class="editing-card__title">${video.title}</span>
+        <span class="editing-card__action">Ver pieza ↗</span>
+      </span>
+    </button>
   </article>
 `).join('');
 

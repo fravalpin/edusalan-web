@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { narratorVideos, documentaryVideos, televisionVideos } from '../src/data/videos.js';
+import { narratorVideos, documentaryVideos, televisionVideos, editingVideos } from '../src/data/videos.js';
 
 test('el bloque Narrador mantiene los cuatro vídeos y el orden de las especificaciones', () => {
   assert.deepEqual(
@@ -33,6 +33,21 @@ test('Televisión conserva los cuatro vídeos en el orden de las especificacione
 
 test('cada vídeo de Televisión incluye título y una miniatura local', () => {
   for (const video of televisionVideos) {
+    assert.equal(typeof video.title, 'string');
+    assert.ok(video.title.length > 0);
+    assert.match(video.thumbnail, /^\/assets\/videos\/[a-z0-9-]+\.jpg$/);
+  }
+});
+
+test('Edición y locución conserva los cinco vídeos en el orden de las especificaciones', () => {
+  assert.deepEqual(
+    editingVideos.map((video) => video.id),
+    ['z6RrnFD5hZQ', 'bRoZ8LKEuBQ', 'gNh3n4PqdVA', 'N9ebVML5MQg', 'js8Rw6tTYbc']
+  );
+});
+
+test('cada vídeo de Edición y locución incluye título y una miniatura local', () => {
+  for (const video of editingVideos) {
     assert.equal(typeof video.title, 'string');
     assert.ok(video.title.length > 0);
     assert.match(video.thumbnail, /^\/assets\/videos\/[a-z0-9-]+\.jpg$/);

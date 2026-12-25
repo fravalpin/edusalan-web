@@ -3,9 +3,9 @@
 Portfolio one-page para **www.edusalan.com**.
 
 - **Fuente funcional:** `doc/specifications.docx`.
-- **Recursos disponibles:** `doc/LOGOS/`.
-- **Estado actual:** Presentación, Narrador, Documentales y Televisión completados con la dirección 01 Editorial.
-- **Próximo hito:** continuar con Edición y locución.
+- **Recursos disponibles:** `doc/LOGOS/`, `doc/FOTOS/` y `doc/specifications.docx`.
+- **Estado actual:** Presentación, Narrador, Documentales, Televisión y Edición y locución completados con la dirección 01 Editorial.
+- **Próximo hito:** continuar con Docencia.
 - **Responsables y fechas:** pendientes de asignar.
 
 ## Cómo actualizar este archivo
@@ -31,14 +31,14 @@ Portfolio one-page para **www.edusalan.com**.
 - [x] Seleccionar la dirección visual **01 Editorial** como base del desarrollo.
 - [x] Elegir el logotipo **D1** como marca principal de la propuesta Editorial.
 - [ ] Elegir o preparar el favicon.
-- [x] Conseguir e incorporar los logos de **DAZN** y **Premier Padel** (recibidos en `doc/CAMBIOS WEB 1/`).
+- [x] Conseguir e incorporar los logos de **DAZN** y **Premier Padel** (optimizados en `public/assets/media-dazn.png` y `media-premier-padel.png`).
 - [x] Revisar la calidad, transparencias y fondos de los logos aportados.
 - [x] Optimizar los recursos utilizados en el prototipo y copiarlos a `public/assets/`.
-- [ ] Optimizar las imágenes restantes cuando se incorporen nuevas secciones.
-- [x] Catalogar el reel, los vídeos de Narrador, los nueve documentales y los cuatro de Televisión con título, categoría e identificador de YouTube.
-- [ ] Catalogar los vídeos de las secciones restantes (Edición y locución).
-- [x] Descargar y revisar las miniaturas del reel, Narrador, Documentales y Televisión.
-- [ ] Comprobar la disponibilidad de los vídeos de Edición y locución.
+- [x] Optimizar los recursos de todas las secciones incorporadas hasta ahora.
+- [x] Catalogar el reel, los vídeos de Narrador, los nueve documentales, los cuatro de Televisión y los cinco de Edición y locución con título, categoría e identificador de YouTube.
+- [ ] Catalogar los recursos de las secciones restantes (Docencia e In the Zone).
+- [x] Descargar y revisar las miniaturas del reel, Narrador, Documentales, Televisión y Edición y locución.
+- [x] Comprobar la disponibilidad de los vídeos de Edición y locución.
 - [ ] Confirmar la dirección pública de contacto; provisionalmente se usa `hola@edusalan.com` como redirección al correo actual.
 - [x] Decidido: sin formulario; el contacto será email y redes.
 - [ ] Decidir si se añaden anclas discretas de navegación o sólo navegación por scroll.
@@ -65,7 +65,7 @@ Portfolio one-page para **www.edusalan.com**.
 - [x] Maquetar la presencia de marca «Edu Salán – La voz del deporte».
 - [x] Integrar el reel/videobook con una miniatura y carga del reproductor bajo demanda.
 - [x] Añadir la biografía respetando el texto del documento de especificaciones.
-- [x] Crear la tira con los logos disponibles; DAZN se añadirá cuando se reciba el recurso.
+- [x] Crear la tira con todos los logos disponibles, incluidos DAZN y Premier Padel.
 - [x] Revisar la composición y legibilidad en móvil y escritorio.
 
 ### Narrador
@@ -84,16 +84,16 @@ Portfolio one-page para **www.edusalan.com**.
 ## 4. Página completa
 
 - [x] Crear **Documentales y reportajes** con su texto, pieza destacada y los nueve vídeos del documento sobre fondo claro.
-- [x] Crear **Televisión** con Presentador destacado y Análisis, Entrevistas y Reportero en columna, sobre fondo oscuro.
-- [ ] Crear **Edición y locución** con todas las piezas indicadas.
+- [x] Crear **Televisión** con Presentador destacado y Análisis, Entrevistas y Reportero en tres filas horizontales de igual altura, sobre fondo oscuro.
+- [x] Crear **Edición y locución** con las cinco piezas en mosaico editorial 2 + 3 sobre fondo claro.
 - [ ] Crear **Docencia** sin vídeos, respetando el texto facilitado.
 - [ ] Crear **In the Zone by Edu Salán** con su descripción y enlace al canal.
 - [x] Crear **Contacto** al final con email provisional y enlaces a redes.
 - [ ] Añadir iconos gráficos a los enlaces de Instagram, X, LinkedIn y YouTube (ahora son enlaces de texto).
-- [ ] Asegurar que los enlaces externos usan `target="_blank"` y `rel="noopener noreferrer"` cuando proceda.
+- [x] Asegurar que los enlaces externos actuales usan `target="_blank"` y `rel="noopener noreferrer"`.
 - [x] Crear el cierre con logotipo y copyright.
 - [ ] Añadir apariciones y transiciones discretas con CSS e IntersectionObserver.
-- [ ] Respetar `prefers-reduced-motion` y evitar animaciones imprescindibles para acceder al contenido.
+- [x] Respetar `prefers-reduced-motion` y evitar animaciones imprescindibles para acceder al contenido (regla CSS aplicada; falta comprobación final).
 - [ ] Revisar el orden, los textos y todos los enlaces contra `doc/specifications.docx`.
 
 **Criterio de cierre:** todas las secciones de la primera versión están completas y no queda contenido provisional salvo los bloqueos registrados.
@@ -142,9 +142,8 @@ Portfolio one-page para **www.edusalan.com**.
 
 ## Bloqueos y decisiones abiertas
 
-- Logo de DAZN pendiente de localizar o solicitar.
 - Contenido y fotografías de Black Mamba Studios pendientes.
-- Email público y sistema de contacto pendientes de confirmación.
+- Email público pendiente de confirmación (contacto por email y redes, sin formulario).
 - Navegación mediante anclas pendiente de decidir en el prototipo.
 
 ## Registro de cambios
@@ -156,6 +155,7 @@ Portfolio one-page para **www.edusalan.com**.
 - [2026-12-19] Commit `a90a158` desplegado en GitHub Pages; live verificado en https://fravalpin.github.io/edusalan-web/ (nuevo texto, logos DAZN/Premier Padel y contacto presentes).
 - [2026-12-21] Squash de los refinamientos de portada y documentales: texto justificado y columna más ancha, scroll horizontal de documentales en móvil, titular a todo el ancho con standfirst «y mucho más.» (fuera del grid para no separarse en pantallas grandes) y margen del titular a 5px; desplegado y verificado.
 - [2026-12-21] Sección **Televisión** sobre fondo oscuro: Presentador destacado centrado verticalmente y columna izquierda más ancha + Análisis, Entrevistas y Reportero en tres filas horizontales de igual altura; cuatro reproductores verificados y responsive sin overflow; desplegado y verificado.
+- [2026-12-25] Sección **Edición y locución** sobre papel claro: mosaico 2 + 3 (dos piezas anchas y tres iguales), cinco reproductores verificados y responsive sin overflow; desplegado y verificado.
 
 Usar esta plantilla al completar hitos:
 

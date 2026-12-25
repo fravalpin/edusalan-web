@@ -91,3 +91,31 @@ export const televisionVideos = [
     thumbnail: '/assets/videos/television-reportero.jpg',
   },
 ];
+
+export const editingVideos = [
+  {
+    id: 'z6RrnFD5hZQ',
+    title: 'El cometa Doncic',
+    thumbnail: '/assets/videos/edicion-cometa-doncic.jpg',
+  },
+  {
+    id: 'bRoZ8LKEuBQ',
+    title: 'El día más duro de Sinner',
+    thumbnail: '/assets/videos/edicion-sinner.jpg',
+  },
+  {
+    id: 'gNh3n4PqdVA',
+    title: 'La Selección Español haciendo historia',
+    thumbnail: '/assets/videos/edicion-seleccion.jpg',
+  },
+  {
+    id: 'N9ebVML5MQg',
+    title: 'Las dos caras de Sabalenka',
+    thumbnail: '/assets/videos/edicion-sabalenka.jpg',
+  },
+  {
+    id: 'js8Rw6tTYbc',
+    title: 'Top 5 mejores jugadas',
+    thumbnail: '/assets/videos/edicion-top5.jpg',
+  },
+];
