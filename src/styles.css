@@ -682,12 +682,12 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
   position: relative;
   z-index: 1;
   margin: 0;
-  font-family: 'Reenie Beanie', cursive;
-  font-size: clamp(96px, 11vw, 170px);
-  font-weight: 400;
-  line-height: .82;
+  font-family: 'Cabin Sketch', cursive;
+  font-size: clamp(60px, 7vw, 116px);
+  font-weight: 700;
+  line-height: 1;
   letter-spacing: .01em;
-  text-transform: none;
+  text-transform: uppercase;
   color: #f3efe4;
   text-shadow: 0 0 2px rgba(243, 239, 228, .35), 0 0 10px rgba(243, 239, 228, .08);
 }
@@ -906,7 +906,7 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
   .teaching__heading { padding: 0 22px; }
   .teaching__heading h2 { font-size: clamp(62px, 20vw, 104px); }
   .teaching__board { margin: 36px 22px 0; padding: 30px 22px 34px; border-width: 7px; }
-  .teaching__quote { font-size: clamp(52px, 14vw, 150px); line-height: .86; }
+  .teaching__quote { font-size: clamp(40px, 11vw, 100px); line-height: .95; }
   .teaching__grid { margin: 36px 22px 0; gap: 30px; }
   .teaching__item p:last-child { font-size: 14px; }
   .contact { padding: 60px 22px 72px; }
