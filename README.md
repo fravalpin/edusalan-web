@@ -34,6 +34,7 @@ Prototipo funcional de **Presentación + Narrador** basado en la dirección visu
 - **Televisión** sobre fondo oscuro, con Presentador destacado y Análisis, Entrevistas y Reportero en tres filas iguales.
 - **Edición y locución** sobre papel claro, con las cinco piezas en un mosaico editorial 2 + 3.
 - **Docencia** como pausa tipográfica: pizarra con marco de madera y tipografía dibujada (Cabin Sketch) para «Contar el deporte también se enseña.», y tres bloques editoriales.
+- **In the Zone by Edu Salán** sobre naranja pleno, con texto y enlace externo al canal de YouTube.
 - Portada con texto de presentación de cuatro párrafos, logos DAZN y Premier Padel, y enlace «Contacto» en la cabecera.
 - Diseño responsive y sin overflow horizontal de página entre 320 y 1440 px.
 

@@ -721,6 +721,124 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
 }
 .teaching__item p:last-child { max-width: 36ch; margin: 0; color: #343736; font-size: 15px; line-height: 1.65; }
 
+.zone {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(72px, 9vw, 140px) 5vw clamp(76px, 9vw, 140px);
+  color: var(--ink);
+  background: var(--orange);
+}
+.zone__court {
+  position: absolute;
+  top: 50%;
+  right: -14vw;
+  width: min(68vw, 920px);
+  aspect-ratio: 1;
+  border: 2px solid rgba(11, 13, 14, .22);
+  border-radius: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.zone__court::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 38%;
+  height: 38%;
+  border: 2px solid rgba(11, 13, 14, .2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.zone__court::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 70%;
+  height: 26%;
+  border: 2px solid rgba(11, 13, 14, .2);
+  border-left: 0;
+  transform: translateY(-50%);
+}
+.zone__content {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(280px, .95fr);
+  grid-template-areas: "eyebrow copy" "title copy";
+  column-gap: clamp(32px, 5vw, 80px);
+  align-items: end;
+}
+.zone__eyebrow {
+  grid-area: eyebrow;
+  margin: 0 0 clamp(18px, 2vw, 28px);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+}
+.zone__title {
+  grid-area: title;
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(100px, 14vw, 210px);
+  font-weight: 900;
+  line-height: .8;
+  letter-spacing: -.02em;
+  text-transform: uppercase;
+}
+.zone__title > span { display: block; }
+.zone__zone {
+  display: inline-block;
+  padding: .04em .08em .02em;
+  color: var(--orange);
+  background: var(--ink);
+  line-height: .86;
+}
+.zone__by {
+  margin-top: 18px;
+  font-family: var(--body);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .18em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.zone__copy {
+  grid-area: copy;
+  align-self: end;
+  justify-self: end;
+  max-width: 560px;
+}
+.zone__copy p {
+  margin: 0 0 28px;
+  color: var(--ink);
+  font-size: clamp(15px, 1.35vw, 17px);
+  font-weight: 500;
+  line-height: 1.7;
+}
+.zone__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 24px;
+  color: var(--paper);
+  background: var(--ink);
+  border: 2px solid var(--ink);
+  font-family: var(--display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color .2s ease, background .2s ease;
+}
+.zone__cta:hover { color: var(--ink); background: var(--paper); }
+.zone__cta span { font-size: 22px; line-height: 1; }
+.zone a:focus-visible { outline-color: var(--ink); }
+
 .contact {
   padding: clamp(72px, 8vw, 128px) 5vw;
   color: var(--white);
@@ -822,6 +940,9 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
   .doc-feature { grid-template-columns: 1fr; }
   .doc-feature__panel { padding: 30px 28px 34px; }
   .teaching__grid { grid-template-columns: 1fr; gap: 32px; }
+  .zone__content { grid-template-columns: 1fr; grid-template-areas: "eyebrow" "title" "copy"; }
+  .zone__copy { justify-self: start; max-width: 640px; margin-top: 36px; }
+  .zone__court { right: -42vw; width: 100vw; }
 }
 
 @media (max-width: 760px) {
@@ -909,6 +1030,13 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
   .teaching__quote { font-size: clamp(40px, 11vw, 100px); line-height: .95; }
   .teaching__grid { margin: 36px 22px 0; gap: 30px; }
   .teaching__item p:last-child { font-size: 14px; }
+  .zone { padding: 64px 22px 76px; }
+  .zone__title { font-size: clamp(84px, 24vw, 140px); }
+  .zone__by { margin-top: 14px; }
+  .zone__copy { margin-top: 30px; }
+  .zone__copy p { margin-bottom: 26px; font-size: 15px; line-height: 1.65; }
+  .zone__cta { padding: 14px 18px; font-size: 18px; }
+  .zone__court { top: 35%; right: -55vw; width: 130vw; }
   .contact { padding: 60px 22px 72px; }
   .contact h2 { font-size: clamp(68px, 23vw, 96px); }
   .contact__email { font-size: clamp(26px, 8.5vw, 40px); }

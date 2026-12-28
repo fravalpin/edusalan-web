@@ -4,8 +4,8 @@ Portfolio one-page para **www.edusalan.com**.
 
 - **Fuente funcional:** `doc/specifications.docx`.
 - **Recursos disponibles:** `doc/LOGOS/`, `doc/FOTOS/` y `doc/specifications.docx`.
-- **Estado actual:** Presentación, Narrador, Documentales, Televisión, Edición y locución y Docencia completados con la dirección 01 Editorial.
-- **Próximo hito:** continuar con In the Zone.
+- **Estado actual:** Presentación, Narrador, Documentales, Televisión, Edición y locución, Docencia e In the Zone completados con la dirección 01 Editorial.
+- **Próximo hito:** retoques de página, accesibilidad/SEO y comprobaciones de publicación.
 - **Responsables y fechas:** pendientes de asignar.
 
 ## Cómo actualizar este archivo
@@ -36,7 +36,8 @@ Portfolio one-page para **www.edusalan.com**.
 - [x] Optimizar los recursos utilizados en el prototipo y copiarlos a `public/assets/`.
 - [x] Optimizar los recursos de todas las secciones incorporadas hasta ahora.
 - [x] Catalogar el reel, los vídeos de Narrador, los nueve documentales, los cuatro de Televisión y los cinco de Edición y locución con título, categoría e identificador de YouTube.
-- [ ] Catalogar los recursos de las secciones restantes (Docencia e In the Zone).
+- [x] Revisar los recursos de Docencia: la sección no requiere fotos ni vídeos.
+- [x] Revisar los recursos de In the Zone: texto y enlace al canal; sin vídeo incrustado.
 - [x] Descargar y revisar las miniaturas del reel, Narrador, Documentales, Televisión y Edición y locución.
 - [x] Comprobar la disponibilidad de los vídeos de Edición y locución.
 - [ ] Confirmar la dirección pública de contacto; provisionalmente se usa `hola@edusalan.com` como redirección al correo actual.
@@ -87,7 +88,7 @@ Portfolio one-page para **www.edusalan.com**.
 - [x] Crear **Televisión** con Presentador destacado y Análisis, Entrevistas y Reportero en tres filas horizontales de igual altura, sobre fondo oscuro.
 - [x] Crear **Edición y locución** con las cinco piezas en mosaico editorial 2 + 3 sobre fondo claro.
 - [x] Crear **Docencia** sin vídeos, con bloque pizarra y tres bloques editoriales, respetando el texto facilitado.
-- [ ] Crear **In the Zone by Edu Salán** con su descripción y enlace al canal.
+- [x] Crear **In the Zone by Edu Salán** en naranja pleno, con titular, texto del documento, líneas de pista y enlace al canal de YouTube.
 - [x] Crear **Contacto** al final con email provisional y enlaces a redes.
 - [ ] Añadir iconos gráficos a los enlaces de Instagram, X, LinkedIn y YouTube (ahora son enlaces de texto).
 - [x] Asegurar que los enlaces externos actuales usan `target="_blank"` y `rel="noopener noreferrer"`.
@@ -158,6 +159,7 @@ Portfolio one-page para **www.edusalan.com**.
 - [2026-12-21] Sección **Televisión** sobre fondo oscuro: Presentador destacado centrado verticalmente y columna izquierda más ancha + Análisis, Entrevistas y Reportero en tres filas horizontales de igual altura; cuatro reproductores verificados y responsive sin overflow; desplegado y verificado.
 - [2026-12-25] Sección **Edición y locución** sobre papel claro: mosaico 2 + 3 (dos piezas anchas y tres iguales), cinco reproductores verificados y responsive sin overflow; desplegado y verificado.
 - [2026-12-25] Sección **Docencia** sin fotos ni vídeos: pizarra con marco de madera, textura de tiza y tipografía dibujada (Cabin Sketch) para «Contar el deporte también se enseña.», y tres bloques editoriales; responsive sin overflow; desplegado y verificado.
+- [2026-12-25] Sección **In the Zone by Edu Salán** sobre naranja pleno: titular, texto del documento, líneas de pista de fondo y enlace externo al canal de YouTube; responsive sin overflow; desplegado y verificado.
 
 Usar esta plantilla al completar hitos:
 
