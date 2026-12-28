@@ -34,7 +34,7 @@ document.querySelector('#documentary-feature').innerHTML = `
     <div>
       <p class="eyebrow">Serie documental · Netflix</p>
       <h3>${featuredDocumentary.title}</h3>
-      <p>Edu Salán fue guionista y jefe de contenidos de la serie documental sobre Carlos Alcaraz.</p>
+      <p>Fui guionista y jefe de contenidos de la serie documental sobre Carlos Alcaraz.</p>
     </div>
     <button class="doc-feature__cta" type="button" data-video-id="${featuredDocumentary.id}" data-video-title="${featuredDocumentary.title}">
       Ver pieza <span aria-hidden="true">▶</span>

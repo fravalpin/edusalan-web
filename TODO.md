@@ -160,6 +160,7 @@ Portfolio one-page para **www.edusalan.com**.
 - [2026-12-25] Sección **Edición y locución** sobre papel claro: mosaico 2 + 3 (dos piezas anchas y tres iguales), cinco reproductores verificados y responsive sin overflow; desplegado y verificado.
 - [2026-12-25] Sección **Docencia** sin fotos ni vídeos: pizarra con marco de madera, textura de tiza y tipografía dibujada (Cabin Sketch) para «Contar el deporte también se enseña.», y tres bloques editoriales; responsive sin overflow; desplegado y verificado.
 - [2026-12-25] Sección **In the Zone by Edu Salán** sobre naranja pleno: titular, texto del documento, líneas de pista de fondo y enlace externo al canal de YouTube; responsive sin overflow; desplegado y verificado.
+- [2026-12-25] Pasada de copy a **primera persona** en presentación, descripciones de secciones, Docencia e In the Zone; metadatos, `alt` y copyright se mantienen en tercera persona; responsive verificado.
 
 Usar esta plantilla al completar hitos:
 
