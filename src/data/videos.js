@@ -105,7 +105,7 @@ export const editingVideos = [
   },
   {
     id: 'gNh3n4PqdVA',
-    title: 'La Selección Español haciendo historia',
+    title: 'La Selección Española haciendo historia',
     thumbnail: '/assets/videos/edicion-seleccion.jpg',
   },
   {
