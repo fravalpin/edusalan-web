@@ -157,7 +157,7 @@ Portfolio one-page para **www.edusalan.com**.
 - [2026-12-21] Squash de los refinamientos de portada y documentales: texto justificado y columna más ancha, scroll horizontal de documentales en móvil, titular a todo el ancho con standfirst «y mucho más.» (fuera del grid para no separarse en pantallas grandes) y margen del titular a 5px; desplegado y verificado.
 - [2026-12-21] Sección **Televisión** sobre fondo oscuro: Presentador destacado centrado verticalmente y columna izquierda más ancha + Análisis, Entrevistas y Reportero en tres filas horizontales de igual altura; cuatro reproductores verificados y responsive sin overflow; desplegado y verificado.
 - [2026-12-25] Sección **Edición y locución** sobre papel claro: mosaico 2 + 3 (dos piezas anchas y tres iguales), cinco reproductores verificados y responsive sin overflow; desplegado y verificado.
-- [2026-12-25] Sección **Docencia** sin fotos ni vídeos: bloque negro tipo pizarra con «Contar el deporte también se enseña.» y tres bloques editoriales; responsive sin overflow; desplegado y verificado.
+- [2026-12-25] Sección **Docencia** sin fotos ni vídeos: pizarra con marco de madera, textura de tiza y tipografía manuscrita (Reenie Beanie) para «Contar el deporte también se enseña.», y tres bloques editoriales; responsive sin overflow; desplegado y verificado.
 
 Usar esta plantilla al completar hitos:
 
