@@ -628,6 +628,64 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
 }
 .editing-card__button:hover .editing-card__action { text-decoration: underline; }
 
+.teaching {
+  padding: clamp(64px, 7vw, 112px) 0 clamp(76px, 8vw, 124px);
+  color: var(--ink);
+  background: var(--paper);
+}
+.teaching__heading { padding: 0 5vw; }
+.teaching__heading .eyebrow { margin-bottom: 14px; color: var(--orange-dark); font-size: 12px; }
+.teaching__heading h2 {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(80px, 10vw, 160px);
+  font-weight: 800;
+  line-height: .8;
+  text-transform: uppercase;
+}
+.teaching__heading h2 span { color: var(--orange-dark); }
+.teaching__board {
+  margin: clamp(34px, 4vw, 56px) 5vw 0;
+  padding: clamp(32px, 5vw, 76px);
+  color: var(--white);
+  background: var(--ink);
+}
+.teaching__quote {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(50px, 7vw, 110px);
+  font-weight: 800;
+  line-height: .86;
+  letter-spacing: -.02em;
+  text-transform: uppercase;
+}
+.teaching__quote span { color: var(--orange); }
+.teaching__grid {
+  margin: clamp(44px, 5vw, 68px) 5vw 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 48px);
+}
+.teaching__item { padding-top: 20px; border-top: 2px solid var(--orange); }
+.teaching__label {
+  margin: 0 0 12px;
+  color: var(--orange-dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.teaching__item h3 {
+  margin: 0 0 14px;
+  font-family: var(--display);
+  font-size: clamp(30px, 3vw, 46px);
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+.teaching__item p:last-child { max-width: 36ch; margin: 0; color: #343736; font-size: 15px; line-height: 1.65; }
+
 .contact {
   padding: clamp(72px, 8vw, 128px) 5vw;
   color: var(--white);
@@ -728,6 +786,7 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
 @media (max-width: 900px) {
   .doc-feature { grid-template-columns: 1fr; }
   .doc-feature__panel { padding: 30px 28px 34px; }
+  .teaching__grid { grid-template-columns: 1fr; gap: 32px; }
 }
 
 @media (max-width: 760px) {
@@ -808,6 +867,13 @@ button:hover .play-button { transform: scale(1.07); background: var(--ink); }
   .editing__heading h2 { font-size: clamp(48px, 15vw, 88px); }
   .editing__mosaic { grid-template-columns: 1fr; gap: 30px; padding: 26px 22px 0; }
   .editing-card:nth-child(1) { grid-column: auto; }
+  .teaching { padding: 58px 0 78px; }
+  .teaching__heading { padding: 0 22px; }
+  .teaching__heading h2 { font-size: clamp(62px, 20vw, 104px); }
+  .teaching__board { margin: 36px 22px 0; padding: 30px 22px 34px; }
+  .teaching__quote { font-size: clamp(34px, 10.5vw, 110px); }
+  .teaching__grid { margin: 36px 22px 0; gap: 30px; }
+  .teaching__item p:last-child { font-size: 14px; }
   .contact { padding: 60px 22px 72px; }
   .contact h2 { font-size: clamp(68px, 23vw, 96px); }
   .contact__email { font-size: clamp(26px, 8.5vw, 40px); }

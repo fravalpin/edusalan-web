@@ -4,8 +4,8 @@ Portfolio one-page para **www.edusalan.com**.
 
 - **Fuente funcional:** `doc/specifications.docx`.
 - **Recursos disponibles:** `doc/LOGOS/`, `doc/FOTOS/` y `doc/specifications.docx`.
-- **Estado actual:** Presentación, Narrador, Documentales, Televisión y Edición y locución completados con la dirección 01 Editorial.
-- **Próximo hito:** continuar con Docencia.
+- **Estado actual:** Presentación, Narrador, Documentales, Televisión, Edición y locución y Docencia completados con la dirección 01 Editorial.
+- **Próximo hito:** continuar con In the Zone.
 - **Responsables y fechas:** pendientes de asignar.
 
 ## Cómo actualizar este archivo
@@ -86,7 +86,7 @@ Portfolio one-page para **www.edusalan.com**.
 - [x] Crear **Documentales y reportajes** con su texto, pieza destacada y los nueve vídeos del documento sobre fondo claro.
 - [x] Crear **Televisión** con Presentador destacado y Análisis, Entrevistas y Reportero en tres filas horizontales de igual altura, sobre fondo oscuro.
 - [x] Crear **Edición y locución** con las cinco piezas en mosaico editorial 2 + 3 sobre fondo claro.
-- [ ] Crear **Docencia** sin vídeos, respetando el texto facilitado.
+- [x] Crear **Docencia** sin vídeos, con bloque pizarra y tres bloques editoriales, respetando el texto facilitado.
 - [ ] Crear **In the Zone by Edu Salán** con su descripción y enlace al canal.
 - [x] Crear **Contacto** al final con email provisional y enlaces a redes.
 - [ ] Añadir iconos gráficos a los enlaces de Instagram, X, LinkedIn y YouTube (ahora son enlaces de texto).
@@ -94,6 +94,7 @@ Portfolio one-page para **www.edusalan.com**.
 - [x] Crear el cierre con logotipo y copyright.
 - [ ] Añadir apariciones y transiciones discretas con CSS e IntersectionObserver.
 - [x] Respetar `prefers-reduced-motion` y evitar animaciones imprescindibles para acceder al contenido (regla CSS aplicada; falta comprobación final).
+- [ ] Repasar cómo introducir fotos de Edu Salán más allá de la portada (ahora casi solo se le ve en el reel inicial); valorar `doc/FOTOS` sin recargar la página.
 - [ ] Revisar el orden, los textos y todos los enlaces contra `doc/specifications.docx`.
 
 **Criterio de cierre:** todas las secciones de la primera versión están completas y no queda contenido provisional salvo los bloqueos registrados.
@@ -156,6 +157,7 @@ Portfolio one-page para **www.edusalan.com**.
 - [2026-12-21] Squash de los refinamientos de portada y documentales: texto justificado y columna más ancha, scroll horizontal de documentales en móvil, titular a todo el ancho con standfirst «y mucho más.» (fuera del grid para no separarse en pantallas grandes) y margen del titular a 5px; desplegado y verificado.
 - [2026-12-21] Sección **Televisión** sobre fondo oscuro: Presentador destacado centrado verticalmente y columna izquierda más ancha + Análisis, Entrevistas y Reportero en tres filas horizontales de igual altura; cuatro reproductores verificados y responsive sin overflow; desplegado y verificado.
 - [2026-12-25] Sección **Edición y locución** sobre papel claro: mosaico 2 + 3 (dos piezas anchas y tres iguales), cinco reproductores verificados y responsive sin overflow; desplegado y verificado.
+- [2026-12-25] Sección **Docencia** sin fotos ni vídeos: bloque negro tipo pizarra con «Contar el deporte también se enseña.» y tres bloques editoriales; responsive sin overflow; desplegado y verificado.
 
 Usar esta plantilla al completar hitos:
 
